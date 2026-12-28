@@ -1,0 +1,202 @@
+[
+  {
+    "id": "E1",
+    "category": "easy",
+    "question": "What is the minimum attendance percentage required in a semester to attend end semester examinations at GITAM?",
+    "expected_pages": [7],
+    "any_keywords": ["85%"],
+    "ground_truth": "85% attendance in all courses put together in any semester."
+  },
+  {
+    "id": "E2",
+    "category": "easy",
+    "question": "What is the total credit requirement for the GITAM BTech CSE program?",
+    "expected_pages": [21],
+    "any_keywords": ["165"],
+    "ground_truth": "165 total credits (compared to 160 suggested by AICTE)."
+  },
+  {
+    "id": "E3",
+    "category": "easy",
+    "question": "What is the medium of instruction for the BTech CSE program at GITAM?",
+    "expected_pages": [7],
+    "any_keywords": ["English"],
+    "ground_truth": "English."
+  },
+  {
+    "id": "E4",
+    "category": "easy",
+    "question": "Which entrance test conducted by GITAM is used for BTech admission?",
+    "expected_pages": [5],
+    "any_keywords": ["GAT", "GITAM Admission Test"],
+    "ground_truth": "GITAM Admission Test (GAT), alongside specified rank holders of JEE Mains / EAMCET."
+  },
+  {
+    "id": "E5",
+    "category": "easy",
+    "question": "What is the minimum CGPA required up to IV semester to register for BTech (Honors)?",
+    "expected_pages": [12],
+    "any_keywords": ["8.0"],
+    "ground_truth": "8.0 CGPA or above up to IV semester."
+  },
+  {
+    "id": "E6",
+    "category": "easy",
+    "question": "What is the CGPA required for First Class with Distinction after completing the program?",
+    "expected_pages": [13],
+    "any_keywords": ["8.0"],
+    "ground_truth": ">8.0 CGPA and passing all courses in the first attempt."
+  },
+  {
+    "id": "E7",
+    "category": "easy",
+    "question": "What is the course title of 19ECS234?",
+    "expected_pages": [18, 150],
+    "any_keywords": ["Design and Analysis of Algorithms"],
+    "ground_truth": "Design and Analysis of Algorithms."
+  },
+  {
+    "id": "E8",
+    "category": "easy",
+    "question": "What is the course title of 19EMA101?",
+    "expected_pages": [15, 31, 32],
+    "any_keywords": ["Engineering Mathematics I", "Calculus and Algebra"],
+    "ground_truth": "Engineering Mathematics I (Calculus and Algebra)."
+  },
+  {
+    "id": "E9",
+    "category": "easy",
+    "question": "What is the course title of 19EOE319?",
+    "expected_pages": [24, 220],
+    "any_keywords": ["Introduction to Music"],
+    "ground_truth": "Introduction to Music."
+  },
+  {
+    "id": "E10",
+    "category": "easy",
+    "question": "What is the course title of 19EBT473?",
+    "expected_pages": [300],
+    "any_keywords": ["Bioinformatics"],
+    "ground_truth": "Introduction To Bioinformatics."
+  },
+  {
+    "id": "H1",
+    "category": "hard",
+    "question": "Under what conditions and attendance range can the Vice-Chancellor condone attendance shortage at GITAM?",
+    "expected_pages": [7],
+    "any_keywords": ["75%", "84%", "medical"],
+    "ground_truth": "Between 75% and 84% on medical grounds and payment of a prescribed fee, on recommendation of Principal/Director."
+  },
+  {
+    "id": "H2",
+    "category": "hard",
+    "question": "How many additional credits must a student complete for BTech (Honors) and what courses does it include?",
+    "expected_pages": [12],
+    "any_keywords": ["20", "six theory", "seminar"],
+    "ground_truth": "Additional 20 credits (six theory courses + seminar) approved by the respective DC."
+  },
+  {
+    "id": "H3",
+    "category": "hard",
+    "question": "When are odd and even semester supplementary examinations conducted at GITAM?",
+    "expected_pages": [11],
+    "any_keywords": ["April", "May", "October", "November"],
+    "ground_truth": "Odd semesters (I, III, V, VII) during April/May; Even semesters (II, IV, VI, VIII) during October/November."
+  },
+  {
+    "id": "H4",
+    "category": "hard",
+    "question": "In Table 1, how are the 40 marks of continuous evaluation for theory courses split?",
+    "expected_pages": [8],
+    "any_keywords": ["20", "mid", "Coursera", "assignments"],
+    "ground_truth": "20 marks for mid examinations (average of 3 tests scaled to 20) and 20 marks for quizzes/assignments/Coursera certifications."
+  },
+  {
+    "id": "H5",
+    "category": "hard",
+    "question": "In Table 1, how are the 100 marks for Project work (VII & VIII Semesters) distributed?",
+    "expected_pages": [9],
+    "any_keywords": ["40", "30", "Viva"],
+    "ground_truth": "40 marks periodic evaluation by supervisor, 30 marks mid-term evaluation by panel, 30 marks final report/presentation/viva-voce."
+  },
+  {
+    "id": "H6",
+    "category": "hard",
+    "question": "Within how much time after the announcement of results can a student request retotaling or revaluation of a theory answer script?",
+    "expected_pages": [10],
+    "any_keywords": ["one week", "1 week"],
+    "ground_truth": "Within one week after the announcement of the results by paying the prescribed fee."
+  },
+  {
+    "id": "H7",
+    "category": "hard",
+    "question": "How many Program Core (PC) credits and Program Elective (PE) credits are in GITAM BTech CSE compared to AICTE?",
+    "expected_pages": [21],
+    "any_keywords": ["55", "18"],
+    "ground_truth": "55 Program Core credits (vs 48 AICTE) and 18 Program Elective credits (vs 18 AICTE)."
+  },
+  {
+    "id": "H8",
+    "category": "hard",
+    "question": "Which Open Elective I courses cover foreign languages and what are their course codes?",
+    "expected_pages": [24],
+    "any_keywords": ["19EOE301", "Japanese", "19EOE303", "French"],
+    "ground_truth": "19EOE301 (Japanese for Beginners) and 19EOE303 (French for Beginners)."
+  },
+  {
+    "id": "H9",
+    "category": "hard",
+    "question": "How many times is Betterment of Grades permitted at GITAM and when?",
+    "expected_pages": [14],
+    "any_keywords": ["once"],
+    "ground_truth": "Only once, immediately after completion of the program of study."
+  },
+  {
+    "id": "H10",
+    "category": "hard",
+    "question": "What are the L-T-P-C values for Design and Analysis of Algorithms (19ECS234)?",
+    "expected_pages": [18, 150],
+    "any_keywords": ["3", "2", "4"],
+    "ground_truth": "L=3, T=0, P=2, C=4 (4 credits)."
+  },
+  {
+    "id": "U1",
+    "category": "unanswerable",
+    "question": "What is the annual BTech CSE tuition fee in INR at GITAM Hyderabad campus?",
+    "expected_pages": [],
+    "any_keywords": [],
+    "ground_truth": "Not found in the document."
+  },
+  {
+    "id": "U2",
+    "category": "unanswerable",
+    "question": "What is the annual hostel and mess fee at GITAM Hyderabad?",
+    "expected_pages": [],
+    "any_keywords": [],
+    "ground_truth": "Not found in the document."
+  },
+  {
+    "id": "U3",
+    "category": "unanswerable",
+    "question": "Who is the current Vice-Chancellor of GITAM University?",
+    "expected_pages": [],
+    "any_keywords": [],
+    "ground_truth": "Not found in the document."
+  },
+  {
+    "id": "U4",
+    "category": "unanswerable",
+    "question": "What was the highest CTC placement package at GITAM Hyderabad in 2025?",
+    "expected_pages": [],
+    "any_keywords": [],
+    "ground_truth": "Not found in the document."
+  },
+  {
+    "id": "U5",
+    "category": "unanswerable",
+    "question": "What are the campus bus timings from Secunderabad to GITAM Rudraram Hyderabad?",
+    "expected_pages": [],
+    "any_keywords": [],
+    "ground_truth": "Not found in the document."
+  }
+]
